@@ -1,0 +1,8 @@
+Version del programa de nominas/
+mi_empresa.db
+mainRoles.py
+ventana.ui
+# Python cache
+__pycache__/
+*.pyc
+.env
